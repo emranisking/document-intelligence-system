@@ -1,0 +1,9 @@
+**/node_modules
+**/.next
+**/dist
+**/__pycache__
+processing/models
+processing/eval/datasets
+deliverables
+.git
+.env

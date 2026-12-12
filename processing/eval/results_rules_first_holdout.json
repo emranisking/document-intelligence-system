@@ -1,0 +1,677 @@
+{
+ "generated_at": "2026-12-12T09:04:10+00:00",
+ "provider": "rules",
+ "python": "3.13.18",
+ "machine": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+ "datasets": [
+  {
+   "dataset": "dev",
+   "files": 30,
+   "eligible_files": 28,
+   "invoices": 38,
+   "field_accuracy_percent": 99.67,
+   "per_field_percent": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "supplier_name": 100.0,
+    "customer_name": 100.0,
+    "subtotal": 100.0,
+    "tax": 100.0,
+    "total": 100.0,
+    "currency": 97.37
+   },
+   "line_item_accuracy_percent": 95.89,
+   "invoice_exact_match_percent": 94.74,
+   "invented_values": {
+    "count": 0,
+    "of_absent_fields": 1
+   },
+   "accuracy_by_category_percent": {
+    "digital_pdf": 100.0,
+    "scanned_pdf": 100.0,
+    "image": 100.0,
+    "poor_image": 93.75,
+    "multipage_pdf": 100.0,
+    "multi_invoice_pdf": 100.0,
+    "missing_field": 100.0,
+    "spreadsheet": 100.0
+   },
+   "document_success_rate_percent": 100.0,
+   "failure_rate_percent": 0.0,
+   "needs_review_files": 3,
+   "corrupted_files_rejected": [
+    2,
+    2
+   ],
+   "processing_seconds": {
+    "total": 13.13,
+    "mean": 0.469,
+    "median": 0.007,
+    "p95": 2.544,
+    "max": 2.603
+   },
+   "files_detail": [
+    {
+     "file": "digital_01.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.007,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_02.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.003,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_03.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.003,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_04.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.002,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_05.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.002,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_06.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.002,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_07.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.002,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_08.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.002,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "digital_09.pdf",
+     "category": "digital_pdf",
+     "seconds": 0.003,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "scanned_01.pdf",
+     "category": "scanned_pdf",
+     "seconds": 0.974,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "scanned_02.pdf",
+     "category": "scanned_pdf",
+     "seconds": 0.93,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "scanned_03.pdf",
+     "category": "scanned_pdf",
+     "seconds": 0.989,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "scanned_04.pdf",
+     "category": "scanned_pdf",
+     "seconds": 0.908,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "scanned_05.pdf",
+     "category": "scanned_pdf",
+     "seconds": 1.056,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "image_01.jpg",
+     "category": "image",
+     "seconds": 0.571,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "image_02.jpg",
+     "category": "poor_image",
+     "seconds": 2.544,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "image_03.jpg",
+     "category": "image",
+     "seconds": 0.567,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "image_04.png",
+     "category": "image",
+     "seconds": 0.452,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "image_05.png",
+     "category": "poor_image",
+     "seconds": 2.603,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "image_06.png",
+     "category": "image",
+     "seconds": 0.486,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "image_07.tiff",
+     "category": "image",
+     "seconds": 0.512,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "image_08.tiff",
+     "category": "image",
+     "seconds": 0.491,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "multipage_01.pdf",
+     "category": "multipage_pdf",
+     "seconds": 0.004,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "two_invoices_01.pdf",
+     "category": "multi_invoice_pdf",
+     "seconds": 0.004,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "missing_customer_01.pdf",
+     "category": "missing_field",
+     "seconds": 0.002,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "register_01.csv",
+     "category": "spreadsheet",
+     "seconds": 0.001,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "register_01.xlsx",
+     "category": "spreadsheet",
+     "seconds": 0.008,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "register_01.xls",
+     "category": "spreadsheet",
+     "seconds": 0.001,
+     "status": "COMPLETED",
+     "error": null
+    },
+    {
+     "file": "corrupted_01.pdf",
+     "category": "corrupted",
+     "seconds": 0.0,
+     "status": "FAILED",
+     "error": "CORRUPTED_FILE"
+    },
+    {
+     "file": "corrupted_02.xlsx",
+     "category": "corrupted",
+     "seconds": 0.0,
+     "status": "FAILED",
+     "error": "CORRUPTED_FILE"
+    }
+   ],
+   "field_errors": [
+    {
+     "file": "image_05.png",
+     "field": "currency",
+     "expected": "BDT",
+     "actual": null
+    }
+   ]
+  },
+  {
+   "dataset": "holdout",
+   "files": 13,
+   "eligible_files": 13,
+   "invoices": 17,
+   "field_accuracy_percent": 67.65,
+   "per_field_percent": {
+    "invoice_number": 64.71,
+    "invoice_date": 64.71,
+    "supplier_name": 64.71,
+    "customer_name": 58.82,
+    "subtotal": 29.41,
+    "tax": 100.0,
+    "total": 58.82,
+    "currency": 100.0
+   },
+   "line_item_accuracy_percent": 26.47,
+   "invoice_exact_match_percent": 29.41,
+   "invented_values": {
+    "count": 0,
+    "of_absent_fields": 0
+   },
+   "accuracy_by_category_percent": {
+    "unseen_digital": 56.25,
+    "unseen_scan": 56.25,
+    "unseen_poor": 43.75,
+    "unseen_spreadsheet": 100.0
+   },
+   "document_success_rate_percent": 100.0,
+   "failure_rate_percent": 0.0,
+   "needs_review_files": 12,
+   "corrupted_files_rejected": [
+    0,
+    0
+   ],
+   "processing_seconds": {
+    "total": 8.11,
+    "mean": 0.624,
+    "median": 0.004,
+    "p95": 2.852,
+    "max": 2.852
+   },
+   "files_detail": [
+    {
+     "file": "layout_01.pdf",
+     "category": "unseen_digital",
+     "seconds": 0.002,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_02.pdf",
+     "category": "unseen_digital",
+     "seconds": 0.004,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_03.pdf",
+     "category": "unseen_digital",
+     "seconds": 0.002,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_04.pdf",
+     "category": "unseen_digital",
+     "seconds": 0.003,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_05.pdf",
+     "category": "unseen_digital",
+     "seconds": 0.002,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_06.pdf",
+     "category": "unseen_digital",
+     "seconds": 0.003,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_07.jpg",
+     "category": "unseen_scan",
+     "seconds": 0.584,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_08.png",
+     "category": "unseen_scan",
+     "seconds": 0.533,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_09.tiff",
+     "category": "unseen_scan",
+     "seconds": 0.49,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_10.pdf",
+     "category": "unseen_scan",
+     "seconds": 1.01,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_11.jpg",
+     "category": "unseen_poor",
+     "seconds": 2.852,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "layout_12.png",
+     "category": "unseen_poor",
+     "seconds": 2.625,
+     "status": "NEEDS_REVIEW",
+     "error": null
+    },
+    {
+     "file": "ledger.csv",
+     "category": "unseen_spreadsheet",
+     "seconds": 0.001,
+     "status": "COMPLETED",
+     "error": null
+    }
+   ],
+   "field_errors": [
+    {
+     "file": "layout_01.pdf",
+     "field": "customer_name",
+     "expected": "Skyline Constructions Inc.",
+     "actual": null
+    },
+    {
+     "file": "layout_01.pdf",
+     "field": "subtotal",
+     "expected": "128500.00",
+     "actual": null
+    },
+    {
+     "file": "layout_02.pdf",
+     "field": "invoice_number",
+     "expected": "HX4401/26",
+     "actual": null
+    },
+    {
+     "file": "layout_02.pdf",
+     "field": "invoice_date",
+     "expected": "2026-01-23",
+     "actual": null
+    },
+    {
+     "file": "layout_02.pdf",
+     "field": "supplier_name",
+     "expected": "Jamuna Industries Ltd.",
+     "actual": "House 12, Road 5, Dhaka"
+    },
+    {
+     "file": "layout_02.pdf",
+     "field": "subtotal",
+     "expected": "269900.00",
+     "actual": null
+    },
+    {
+     "file": "layout_02.pdf",
+     "field": "total",
+     "expected": "310385.00",
+     "actual": null
+    },
+    {
+     "file": "layout_03.pdf",
+     "field": "customer_name",
+     "expected": "Bengal Foods Limited",
+     "actual": null
+    },
+    {
+     "file": "layout_03.pdf",
+     "field": "subtotal",
+     "expected": "271600.00",
+     "actual": null
+    },
+    {
+     "file": "layout_04.pdf",
+     "field": "invoice_number",
+     "expected": "HX4403/26",
+     "actual": null
+    },
+    {
+     "file": "layout_04.pdf",
+     "field": "invoice_date",
+     "expected": "2026-05-28",
+     "actual": null
+    },
+    {
+     "file": "layout_04.pdf",
+     "field": "supplier_name",
+     "expected": "Meghna Traders",
+     "actual": "House 12, Road 5, Dhaka"
+    },
+    {
+     "file": "layout_04.pdf",
+     "field": "subtotal",
+     "expected": "2100.00",
+     "actual": null
+    },
+    {
+     "file": "layout_04.pdf",
+     "field": "total",
+     "expected": "2415.00",
+     "actual": null
+    },
+    {
+     "file": "layout_05.pdf",
+     "field": "customer_name",
+     "expected": "Skyline Constructions Inc.",
+     "actual": null
+    },
+    {
+     "file": "layout_05.pdf",
+     "field": "subtotal",
+     "expected": "138000.00",
+     "actual": null
+    },
+    {
+     "file": "layout_06.pdf",
+     "field": "invoice_number",
+     "expected": "HX4405/26",
+     "actual": null
+    },
+    {
+     "file": "layout_06.pdf",
+     "field": "invoice_date",
+     "expected": "2026-06-22",
+     "actual": null
+    },
+    {
+     "file": "layout_06.pdf",
+     "field": "supplier_name",
+     "expected": "Delta Office Supplies Inc.",
+     "actual": "House 12, Road 5, Dhaka"
+    },
+    {
+     "file": "layout_06.pdf",
+     "field": "subtotal",
+     "expected": "1680.00",
+     "actual": null
+    },
+    {
+     "file": "layout_06.pdf",
+     "field": "total",
+     "expected": "1932.00",
+     "actual": null
+    },
+    {
+     "file": "layout_07.jpg",
+     "field": "customer_name",
+     "expected": "XYZ Corporation",
+     "actual": null
+    },
+    {
+     "file": "layout_07.jpg",
+     "field": "subtotal",
+     "expected": "260420.00",
+     "actual": null
+    },
+    {
+     "file": "layout_08.png",
+     "field": "invoice_number",
+     "expected": "HX4407/26",
+     "actual": null
+    },
+    {
+     "file": "layout_08.png",
+     "field": "invoice_date",
+     "expected": "2026-10-24",
+     "actual": null
+    },
+    {
+     "file": "layout_08.png",
+     "field": "supplier_name",
+     "expected": "ABC Technologies Ltd.",
+     "actual": "House 12, Road 5, Dhaka"
+    },
+    {
+     "file": "layout_08.png",
+     "field": "subtotal",
+     "expected": "330600.00",
+     "actual": null
+    },
+    {
+     "file": "layout_08.png",
+     "field": "total",
+     "expected": "363660.00",
+     "actual": null
+    },
+    {
+     "file": "layout_09.tiff",
+     "field": "customer_name",
+     "expected": "XYZ Corporation",
+     "actual": null
+    },
+    {
+     "file": "layout_09.tiff",
+     "field": "subtotal",
+     "expected": "7770.00",
+     "actual": null
+    },
+    {
+     "file": "layout_10.pdf",
+     "field": "invoice_number",
+     "expected": "HX4409/26",
+     "actual": null
+    },
+    {
+     "file": "layout_10.pdf",
+     "field": "invoice_date",
+     "expected": "2026-05-22",
+     "actual": null
+    },
+    {
+     "file": "layout_10.pdf",
+     "field": "supplier_name",
+     "expected": "Green Delta Enterprise",
+     "actual": "House 12, Road 5, Dhaka"
+    },
+    {
+     "file": "layout_10.pdf",
+     "field": "subtotal",
+     "expected": "37340.00",
+     "actual": null
+    },
+    {
+     "file": "layout_10.pdf",
+     "field": "total",
+     "expected": "41074.00",
+     "actual": null
+    },
+    {
+     "file": "layout_11.jpg",
+     "field": "customer_name",
+     "expected": "Skyline Constructions Inc.",
+     "actual": null
+    },
+    {
+     "file": "layout_11.jpg",
+     "field": "subtotal",
+     "expected": "76000.00",
+     "actual": null
+    },
+    {
+     "file": "layout_11.jpg",
+     "field": "total",
+     "expected": "87400.00",
+     "actual": "87400.60"
+    },
+    {
+     "file": "layout_12.png",
+     "field": "invoice_number",
+     "expected": "HX4411/26",
+     "actual": null
+    },
+    {
+     "file": "layout_12.png",
+     "field": "invoice_date",
+     "expected": "2026-03-18",
+     "actual": null
+    },
+    {
+     "file": "layout_12.png",
+     "field": "supplier_name",
+     "expected": "Green Delta Enterprise",
+     "actual": "House 12, Road 5, Dhaka"
+    },
+    {
+     "file": "layout_12.png",
+     "field": "customer_name",
+     "expected": "Orion Health Group",
+     "actual": "Onon Health Group"
+    },
+    {
+     "file": "layout_12.png",
+     "field": "subtotal",
+     "expected": "12990.00",
+     "actual": null
+    },
+    {
+     "file": "layout_12.png",
+     "field": "total",
+     "expected": "14289.00",
+     "actual": null
+    }
+   ]
+  }
+ ]
+}

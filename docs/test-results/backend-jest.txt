@@ -1,0 +1,23 @@
+Backend tests (Jest): real PostgreSQL, Redis, processing service and workers; S3 driver against the moto emulator.
+
+test/app.e2e.spec.ts
+  PASSED  Document intelligence API rejects anonymous access and wrong passwords (276 ms)
+  PASSED  Document intelligence API reports health (7 ms)
+  PASSED  Document intelligence API accepts several files at once and rejects bad ones individually (36 ms)
+  PASSED  Document intelligence API processes in the background and records each stage (3331 ms)
+  PASSED  Document intelligence API returns extracted fields with evidence, and OCRs images (15 ms)
+  PASSED  Document intelligence API flags financial inconsistencies for review (10 ms)
+  PASSED  Document intelligence API marks a corrupted file failed without affecting the rest, and allows reprocessing (440 ms)
+  PASSED  Document intelligence API detects duplicate invoices and duplicate files (852 ms)
+  PASSED  Document intelligence API cross-checks a PDF against a spreadsheet (849 ms)
+  PASSED  Document intelligence API applies manual corrections with validation and an audit trail (43 ms)
+  PASSED  Document intelligence API lets a reviewer approve an invoice (16 ms)
+  PASSED  Document intelligence API searches by keyword, filters and meaning (247 ms)
+  PASSED  Document intelligence API enforces roles and tenant isolation (833 ms)
+  PASSED  Document intelligence API serves the original file and Prometheus metrics (9 ms)
+  PASSED  Document intelligence API retries when the processing service is down, fails safely, then recovers (2600 ms)
+  PASSED  Document intelligence API keeps events when the queue is unavailable, and tolerates a repeated job (1831 ms)
+test/storage.s3.spec.ts
+  PASSED  creates the bucket and round-trips a file (62 ms)
+
+Tests: 17 passed, 0 failed, 17 total

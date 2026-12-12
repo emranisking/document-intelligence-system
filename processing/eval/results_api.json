@@ -1,0 +1,22 @@
+{
+ "files": 43,
+ "eligible_files": 41,
+ "completed": 26,
+ "needs_review": 15,
+ "failed": 0,
+ "corrupted_rejected_as_failed": 2,
+ "batch_wall_clock_seconds": 17.7,
+ "documents_per_minute": 145.7,
+ "upload_request_ms": {
+  "median": 6.9,
+  "max": 114.8
+ },
+ "upload_to_result_seconds": {
+  "mean": 8.15,
+  "median": 10.42,
+  "p95": 12.99,
+  "max": 16.58
+ },
+ "success_rate_percent": 100.0,
+ "failure_rate_percent": 0.0
+}

@@ -1,0 +1,1062 @@
+[
+ {
+  "file": "digital_01.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1001",
+    "invoice_date": "2026-11-16",
+    "supplier_name": "Delta Office Supplies Inc.",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "32500.00",
+    "tax": "4875.00",
+    "total": "37375.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Office Chair",
+      "quantity": "5",
+      "unit_price": "6500.00",
+      "total": "32500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_02.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1002",
+    "invoice_date": "2026-02-16",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "118330.00",
+    "tax": "17749.50",
+    "total": "136079.50",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Security Audit Service",
+      "quantity": "5",
+      "unit_price": "18500.00",
+      "total": "92500.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "4",
+      "unit_price": "420.00",
+      "total": "1680.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "2",
+      "unit_price": "12000.00",
+      "total": "24000.00"
+     },
+     {
+      "description": "Network Cable Installation",
+      "quantity": "1",
+      "unit_price": "150.00",
+      "total": "150.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_03.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1003",
+    "invoice_date": "2026-12-15",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "213500.00",
+    "tax": "21350.00",
+    "total": "234850.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Software Development",
+      "quantity": "4",
+      "unit_price": "500.00",
+      "total": "2000.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "3",
+      "unit_price": "12000.00",
+      "total": "36000.00"
+     },
+     {
+      "description": "Office Chair",
+      "quantity": "3",
+      "unit_price": "6500.00",
+      "total": "19500.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "3",
+      "unit_price": "52000.00",
+      "total": "156000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_04.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1004",
+    "invoice_date": "2026-05-13",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "Shapla Retail Ltd.",
+    "subtotal": "89400.00",
+    "tax": "13410.00",
+    "total": "102810.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "6",
+      "unit_price": "2400.00",
+      "total": "14400.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "6",
+      "unit_price": "12000.00",
+      "total": "72000.00"
+     },
+     {
+      "description": "Wireless Mouse",
+      "quantity": "6",
+      "unit_price": "500.00",
+      "total": "3000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_05.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1005",
+    "invoice_date": "2026-10-28",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "236850.00",
+    "tax": "35527.50",
+    "total": "272377.50",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Network Cable Installation",
+      "quantity": "5",
+      "unit_price": "150.00",
+      "total": "750.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "4",
+      "unit_price": "52000.00",
+      "total": "208000.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "1",
+      "unit_price": "18500.00",
+      "total": "18500.00"
+     },
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "4",
+      "unit_price": "2400.00",
+      "total": "9600.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_06.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1006",
+    "invoice_date": "2026-12-16",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Orion Health Group",
+    "subtotal": "25750.00",
+    "tax": "1287.50",
+    "total": "27037.50",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Network Cable Installation",
+      "quantity": "5",
+      "unit_price": "150.00",
+      "total": "750.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "2",
+      "unit_price": "12000.00",
+      "total": "24000.00"
+     },
+     {
+      "description": "Software Development",
+      "quantity": "2",
+      "unit_price": "500.00",
+      "total": "1000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_07.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1007",
+    "invoice_date": "2026-08-28",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "18000.00",
+    "tax": "2700.00",
+    "total": "20700.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "1",
+      "unit_price": "12000.00",
+      "total": "12000.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "6",
+      "unit_price": "1000.00",
+      "total": "6000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_08.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1008",
+    "invoice_date": "2026-01-14",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "35730.00",
+    "tax": "3573.00",
+    "total": "39303.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "4",
+      "unit_price": "2400.00",
+      "total": "9600.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "4",
+      "unit_price": "420.00",
+      "total": "1680.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "2",
+      "unit_price": "12000.00",
+      "total": "24000.00"
+     },
+     {
+      "description": "Network Cable Installation",
+      "quantity": "3",
+      "unit_price": "150.00",
+      "total": "450.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "digital_09.pdf",
+  "category": "digital_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1009",
+    "invoice_date": "2026-08-26",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Shapla Retail Ltd.",
+    "subtotal": "307260.00",
+    "tax": "46089.00",
+    "total": "353349.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "3",
+      "unit_price": "420.00",
+      "total": "1260.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "6",
+      "unit_price": "12000.00",
+      "total": "72000.00"
+     },
+     {
+      "description": "Office Chair",
+      "quantity": "4",
+      "unit_price": "6500.00",
+      "total": "26000.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "4",
+      "unit_price": "52000.00",
+      "total": "208000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "scanned_01.pdf",
+  "category": "scanned_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1010",
+    "invoice_date": "2026-08-18",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "476500.00",
+    "tax": "47650.00",
+    "total": "524150.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "6",
+      "unit_price": "12000.00",
+      "total": "72000.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "6",
+      "unit_price": "52000.00",
+      "total": "312000.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "5",
+      "unit_price": "18500.00",
+      "total": "92500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "scanned_02.pdf",
+  "category": "scanned_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1011",
+    "invoice_date": "2026-08-13",
+    "supplier_name": "Meghna Traders",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "271000.00",
+    "tax": "13550.00",
+    "total": "284550.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "2",
+      "unit_price": "12000.00",
+      "total": "24000.00"
+     },
+     {
+      "description": "Office Chair",
+      "quantity": "6",
+      "unit_price": "6500.00",
+      "total": "39000.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "4",
+      "unit_price": "52000.00",
+      "total": "208000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "scanned_03.pdf",
+  "category": "scanned_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1012",
+    "invoice_date": "2026-02-14",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "37000.00",
+    "tax": "1850.00",
+    "total": "38850.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Security Audit Service",
+      "quantity": "2",
+      "unit_price": "18500.00",
+      "total": "37000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "scanned_04.pdf",
+  "category": "scanned_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1013",
+    "invoice_date": "2026-08-17",
+    "supplier_name": "Delta Office Supplies Inc.",
+    "customer_name": "Orion Health Group",
+    "subtotal": "35500.00",
+    "tax": "5325.00",
+    "total": "40825.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Software Development",
+      "quantity": "6",
+      "unit_price": "500.00",
+      "total": "3000.00"
+     },
+     {
+      "description": "Office Chair",
+      "quantity": "5",
+      "unit_price": "6500.00",
+      "total": "32500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "scanned_05.pdf",
+  "category": "scanned_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1014",
+    "invoice_date": "2026-07-25",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "106250.00",
+    "tax": "15937.50",
+    "total": "122187.50",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Laptop Computer",
+      "quantity": "2",
+      "unit_price": "52000.00",
+      "total": "104000.00"
+     },
+     {
+      "description": "Network Cable Installation",
+      "quantity": "5",
+      "unit_price": "150.00",
+      "total": "750.00"
+     },
+     {
+      "description": "Wireless Mouse",
+      "quantity": "3",
+      "unit_price": "500.00",
+      "total": "1500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_01.jpg",
+  "category": "image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1015",
+    "invoice_date": "2026-01-24",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "208000.00",
+    "tax": "10400.00",
+    "total": "218400.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Laptop Computer",
+      "quantity": "4",
+      "unit_price": "52000.00",
+      "total": "208000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_02.jpg",
+  "category": "poor_image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1016",
+    "invoice_date": "2026-10-18",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "76400.00",
+    "tax": "11460.00",
+    "total": "87860.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "1",
+      "unit_price": "2400.00",
+      "total": "2400.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "4",
+      "unit_price": "12000.00",
+      "total": "48000.00"
+     },
+     {
+      "description": "Office Chair",
+      "quantity": "4",
+      "unit_price": "6500.00",
+      "total": "26000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_03.jpg",
+  "category": "image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1017",
+    "invoice_date": "2026-11-18",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "116000.00",
+    "tax": "5800.00",
+    "total": "121800.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "5",
+      "unit_price": "12000.00",
+      "total": "60000.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "4",
+      "unit_price": "1000.00",
+      "total": "4000.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "1",
+      "unit_price": "52000.00",
+      "total": "52000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_04.png",
+  "category": "image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1018",
+    "invoice_date": "2026-08-13",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "72000.00",
+    "tax": "3600.00",
+    "total": "75600.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "6",
+      "unit_price": "12000.00",
+      "total": "72000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_05.png",
+  "category": "poor_image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1019",
+    "invoice_date": "2026-09-26",
+    "supplier_name": "Meghna Traders",
+    "customer_name": "Orion Health Group",
+    "subtotal": "57500.00",
+    "tax": "5750.00",
+    "total": "63250.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Wireless Mouse",
+      "quantity": "4",
+      "unit_price": "500.00",
+      "total": "2000.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "3",
+      "unit_price": "18500.00",
+      "total": "55500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_06.png",
+  "category": "image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1020",
+    "invoice_date": "2026-08-18",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "57600.00",
+    "tax": "5760.00",
+    "total": "63360.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "4",
+      "unit_price": "2400.00",
+      "total": "9600.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "4",
+      "unit_price": "12000.00",
+      "total": "48000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_07.tiff",
+  "category": "image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1021",
+    "invoice_date": "2026-06-26",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "54680.00",
+    "tax": "8202.00",
+    "total": "62882.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Laptop Computer",
+      "quantity": "1",
+      "unit_price": "52000.00",
+      "total": "52000.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "1",
+      "unit_price": "1000.00",
+      "total": "1000.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "4",
+      "unit_price": "420.00",
+      "total": "1680.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "image_08.tiff",
+  "category": "image",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1022",
+    "invoice_date": "2026-09-19",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "98920.00",
+    "tax": "9892.00",
+    "total": "108812.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "1",
+      "unit_price": "420.00",
+      "total": "420.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "5",
+      "unit_price": "18500.00",
+      "total": "92500.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "6",
+      "unit_price": "1000.00",
+      "total": "6000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "multipage_01.pdf",
+  "category": "multipage_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1023",
+    "invoice_date": "2026-06-18",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Shapla Retail Ltd.",
+    "subtotal": "227950.00",
+    "tax": "22795.00",
+    "total": "250745.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Wireless Mouse",
+      "quantity": "6",
+      "unit_price": "500.00",
+      "total": "3000.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "2",
+      "unit_price": "52000.00",
+      "total": "104000.00"
+     },
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "6",
+      "unit_price": "2400.00",
+      "total": "14400.00"
+     },
+     {
+      "description": "Software Development",
+      "quantity": "6",
+      "unit_price": "500.00",
+      "total": "3000.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "1",
+      "unit_price": "1000.00",
+      "total": "1000.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "5",
+      "unit_price": "420.00",
+      "total": "2100.00"
+     },
+     {
+      "description": "Network Cable Installation",
+      "quantity": "3",
+      "unit_price": "150.00",
+      "total": "450.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "3",
+      "unit_price": "18500.00",
+      "total": "55500.00"
+     },
+     {
+      "description": "Office Chair",
+      "quantity": "5",
+      "unit_price": "6500.00",
+      "total": "32500.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "1",
+      "unit_price": "12000.00",
+      "total": "12000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "two_invoices_01.pdf",
+  "category": "multi_invoice_pdf",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1024",
+    "invoice_date": "2026-07-13",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "2000.00",
+    "tax": "200.00",
+    "total": "2200.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Software Development",
+      "quantity": "4",
+      "unit_price": "500.00",
+      "total": "2000.00"
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2026-1025",
+    "invoice_date": "2026-09-24",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "Orion Health Group",
+    "subtotal": "2900.00",
+    "tax": "435.00",
+    "total": "3335.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Software Development",
+      "quantity": "1",
+      "unit_price": "500.00",
+      "total": "500.00"
+     },
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "1",
+      "unit_price": "2400.00",
+      "total": "2400.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "missing_customer_01.pdf",
+  "category": "missing_field",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1026",
+    "invoice_date": "2026-04-27",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": null,
+    "subtotal": "450.00",
+    "tax": "67.50",
+    "total": "517.50",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Network Cable Installation",
+      "quantity": "3",
+      "unit_price": "150.00",
+      "total": "450.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "register_01.csv",
+  "category": "spreadsheet",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1027",
+    "invoice_date": "2026-05-25",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Shapla Retail Ltd.",
+    "subtotal": "32500.00",
+    "tax": "4875.00",
+    "total": "37375.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1028",
+    "invoice_date": "2026-12-23",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "150.00",
+    "tax": "15.00",
+    "total": "165.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1029",
+    "invoice_date": "2026-10-13",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "9600.00",
+    "tax": "960.00",
+    "total": "10560.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1030",
+    "invoice_date": "2026-02-16",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "104000.00",
+    "tax": "15600.00",
+    "total": "119600.00",
+    "currency": "BDT",
+    "line_items": []
+   }
+  ]
+ },
+ {
+  "file": "register_01.xlsx",
+  "category": "spreadsheet",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1031",
+    "invoice_date": "2026-07-25",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "87000.00",
+    "tax": "8700.00",
+    "total": "95700.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1032",
+    "invoice_date": "2026-09-25",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "18520.00",
+    "tax": "2778.00",
+    "total": "21298.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1033",
+    "invoice_date": "2026-07-21",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "94000.00",
+    "tax": "9400.00",
+    "total": "103400.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1034",
+    "invoice_date": "2026-11-21",
+    "supplier_name": "Sonali Logistics Services",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "2500.00",
+    "tax": "125.00",
+    "total": "2625.00",
+    "currency": "BDT",
+    "line_items": []
+   }
+  ]
+ },
+ {
+  "file": "register_01.xls",
+  "category": "spreadsheet",
+  "expected": [
+   {
+    "invoice_number": "INV-2026-1035",
+    "invoice_date": "2026-09-17",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "22500.00",
+    "tax": "3375.00",
+    "total": "25875.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1036",
+    "invoice_date": "2026-08-27",
+    "supplier_name": "Karnaphuli Systems LLC",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "11040.00",
+    "tax": "1104.00",
+    "total": "12144.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1037",
+    "invoice_date": "2026-09-26",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "4150.00",
+    "tax": "415.00",
+    "total": "4565.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "INV-2026-1038",
+    "invoice_date": "2026-05-17",
+    "supplier_name": "Meghna Traders",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "168000.00",
+    "tax": "25200.00",
+    "total": "193200.00",
+    "currency": "BDT",
+    "line_items": []
+   }
+  ]
+ },
+ {
+  "file": "corrupted_01.pdf",
+  "category": "corrupted",
+  "expected": []
+ },
+ {
+  "file": "corrupted_02.xlsx",
+  "category": "corrupted",
+  "expected": []
+ }
+]

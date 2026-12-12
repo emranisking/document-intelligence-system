@@ -1,0 +1,22 @@
+flowchart TB
+  U([Employee browser]) -->|HTTPS| FE[Next.js frontend<br/>proxies /api]
+  FE --> API[NestJS API<br/>auth, upload, results, search, corrections]
+  API --> PG[(PostgreSQL + pgvector<br/>records, audit, outbox, vectors)]
+  API --> OBJ[(Original files<br/>MinIO / local disk)]
+  PG -->|outbox publisher| R[(Redis / BullMQ)]
+  subgraph W[NestJS workers, scalable separately]
+    Q1[extraction] --> Q2[ai] --> Q3[validation] --> Q4[indexing]
+  end
+  R --> W
+  W --> PG
+  W --> OBJ
+  W -->|internal HTTP + token| PY
+  API -->|embed search query| PY
+  subgraph PY[Python processing service, stateless]
+    P1[parsers<br/>PyMuPDF, openpyxl, xlrd, csv]
+    P2[OCR<br/>OpenCV + Tesseract]
+    P3[extractor<br/>rules or LLM + grounding check]
+    P4[validation and comparison<br/>Decimal arithmetic]
+    P5[embeddings<br/>MiniLM, local]
+  end
+  P3 -.->|optional| LLM{{LLM API}}

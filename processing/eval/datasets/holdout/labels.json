@@ -1,0 +1,483 @@
+[
+ {
+  "file": "layout_01.pdf",
+  "category": "unseen_digital",
+  "expected": [
+   {
+    "invoice_number": "HX4400/26",
+    "invoice_date": "2026-06-14",
+    "supplier_name": "Karnaphuli Systems LLC",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "128500.00",
+    "tax": "12850.00",
+    "total": "141350.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "3",
+      "unit_price": "12000.00",
+      "total": "36000.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "5",
+      "unit_price": "18500.00",
+      "total": "92500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_02.pdf",
+  "category": "unseen_digital",
+  "expected": [
+   {
+    "invoice_number": "HX4401/26",
+    "invoice_date": "2026-01-23",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "269900.00",
+    "tax": "40485.00",
+    "total": "310385.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Security Audit Service",
+      "quantity": "6",
+      "unit_price": "18500.00",
+      "total": "111000.00"
+     },
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "1",
+      "unit_price": "2400.00",
+      "total": "2400.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "3",
+      "unit_price": "52000.00",
+      "total": "156000.00"
+     },
+     {
+      "description": "Software Development",
+      "quantity": "1",
+      "unit_price": "500.00",
+      "total": "500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_03.pdf",
+  "category": "unseen_digital",
+  "expected": [
+   {
+    "invoice_number": "HX4402/26",
+    "invoice_date": "2026-01-24",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "271600.00",
+    "tax": "40740.00",
+    "total": "312340.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Laptop Computer",
+      "quantity": "5",
+      "unit_price": "52000.00",
+      "total": "260000.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "2",
+      "unit_price": "1000.00",
+      "total": "2000.00"
+     },
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "4",
+      "unit_price": "2400.00",
+      "total": "9600.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_04.pdf",
+  "category": "unseen_digital",
+  "expected": [
+   {
+    "invoice_number": "HX4403/26",
+    "invoice_date": "2026-05-28",
+    "supplier_name": "Meghna Traders",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "2100.00",
+    "tax": "315.00",
+    "total": "2415.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "5",
+      "unit_price": "420.00",
+      "total": "2100.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_05.pdf",
+  "category": "unseen_digital",
+  "expected": [
+   {
+    "invoice_number": "HX4404/26",
+    "invoice_date": "2026-07-18",
+    "supplier_name": "Karnaphuli Systems LLC",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "138000.00",
+    "tax": "6900.00",
+    "total": "144900.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Wireless Mouse",
+      "quantity": "2",
+      "unit_price": "500.00",
+      "total": "1000.00"
+     },
+     {
+      "description": "Software Development",
+      "quantity": "6",
+      "unit_price": "500.00",
+      "total": "3000.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "5",
+      "unit_price": "12000.00",
+      "total": "60000.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "4",
+      "unit_price": "18500.00",
+      "total": "74000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_06.pdf",
+  "category": "unseen_digital",
+  "expected": [
+   {
+    "invoice_number": "HX4405/26",
+    "invoice_date": "2026-06-22",
+    "supplier_name": "Delta Office Supplies Inc.",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "1680.00",
+    "tax": "252.00",
+    "total": "1932.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "4",
+      "unit_price": "420.00",
+      "total": "1680.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_07.jpg",
+  "category": "unseen_scan",
+  "expected": [
+   {
+    "invoice_number": "HX4406/26",
+    "invoice_date": "2026-08-21",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "260420.00",
+    "tax": "13021.00",
+    "total": "273441.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Laptop Computer",
+      "quantity": "5",
+      "unit_price": "52000.00",
+      "total": "260000.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "1",
+      "unit_price": "420.00",
+      "total": "420.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_08.png",
+  "category": "unseen_scan",
+  "expected": [
+   {
+    "invoice_number": "HX4407/26",
+    "invoice_date": "2026-10-24",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "330600.00",
+    "tax": "33060.00",
+    "total": "363660.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Network Cable Installation",
+      "quantity": "4",
+      "unit_price": "150.00",
+      "total": "600.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "4",
+      "unit_price": "52000.00",
+      "total": "208000.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "4",
+      "unit_price": "12000.00",
+      "total": "48000.00"
+     },
+     {
+      "description": "Security Audit Service",
+      "quantity": "4",
+      "unit_price": "18500.00",
+      "total": "74000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_09.tiff",
+  "category": "unseen_scan",
+  "expected": [
+   {
+    "invoice_number": "HX4408/26",
+    "invoice_date": "2026-11-28",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "XYZ Corporation",
+    "subtotal": "7770.00",
+    "tax": "1165.50",
+    "total": "8935.50",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Cloud Hosting Subscription",
+      "quantity": "2",
+      "unit_price": "2400.00",
+      "total": "4800.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "6",
+      "unit_price": "420.00",
+      "total": "2520.00"
+     },
+     {
+      "description": "Network Cable Installation",
+      "quantity": "3",
+      "unit_price": "150.00",
+      "total": "450.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_10.pdf",
+  "category": "unseen_scan",
+  "expected": [
+   {
+    "invoice_number": "HX4409/26",
+    "invoice_date": "2026-05-22",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "37340.00",
+    "tax": "3734.00",
+    "total": "41074.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "2",
+      "unit_price": "420.00",
+      "total": "840.00"
+     },
+     {
+      "description": "Annual Support Contract",
+      "quantity": "3",
+      "unit_price": "12000.00",
+      "total": "36000.00"
+     },
+     {
+      "description": "Wireless Mouse",
+      "quantity": "1",
+      "unit_price": "500.00",
+      "total": "500.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_11.jpg",
+  "category": "unseen_poor",
+  "expected": [
+   {
+    "invoice_number": "HX4410/26",
+    "invoice_date": "2026-10-19",
+    "supplier_name": "Padma Software Solutions Limited",
+    "customer_name": "Skyline Constructions Inc.",
+    "subtotal": "76000.00",
+    "tax": "11400.00",
+    "total": "87400.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Security Audit Service",
+      "quantity": "1",
+      "unit_price": "18500.00",
+      "total": "18500.00"
+     },
+     {
+      "description": "Wireless Mouse",
+      "quantity": "3",
+      "unit_price": "500.00",
+      "total": "1500.00"
+     },
+     {
+      "description": "Laptop Computer",
+      "quantity": "1",
+      "unit_price": "52000.00",
+      "total": "52000.00"
+     },
+     {
+      "description": "Mechanical Keyboard",
+      "quantity": "4",
+      "unit_price": "1000.00",
+      "total": "4000.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "layout_12.png",
+  "category": "unseen_poor",
+  "expected": [
+   {
+    "invoice_number": "HX4411/26",
+    "invoice_date": "2026-03-18",
+    "supplier_name": "Green Delta Enterprise",
+    "customer_name": "Orion Health Group",
+    "subtotal": "12990.00",
+    "tax": "1299.00",
+    "total": "14289.00",
+    "currency": "BDT",
+    "line_items": [
+     {
+      "description": "Annual Support Contract",
+      "quantity": "1",
+      "unit_price": "12000.00",
+      "total": "12000.00"
+     },
+     {
+      "description": "Network Cable Installation",
+      "quantity": "1",
+      "unit_price": "150.00",
+      "total": "150.00"
+     },
+     {
+      "description": "A4 Paper Ream",
+      "quantity": "2",
+      "unit_price": "420.00",
+      "total": "840.00"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "ledger.csv",
+  "category": "unseen_spreadsheet",
+  "expected": [
+   {
+    "invoice_number": "HX4500/26",
+    "invoice_date": "2026-11-21",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "37650.00",
+    "tax": "1882.50",
+    "total": "39532.50",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "HX4501/26",
+    "invoice_date": "2026-11-28",
+    "supplier_name": "Jamuna Industries Ltd.",
+    "customer_name": "Northwind Trading Company",
+    "subtotal": "260000.00",
+    "tax": "13000.00",
+    "total": "273000.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "HX4502/26",
+    "invoice_date": "2026-07-19",
+    "supplier_name": "ABC Technologies Ltd.",
+    "customer_name": "Shapla Retail Ltd.",
+    "subtotal": "39000.00",
+    "tax": "5850.00",
+    "total": "44850.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "HX4503/26",
+    "invoice_date": "2026-04-18",
+    "supplier_name": "Karnaphuli Systems LLC",
+    "customer_name": "Orion Health Group",
+    "subtotal": "34400.00",
+    "tax": "1720.00",
+    "total": "36120.00",
+    "currency": "BDT",
+    "line_items": []
+   },
+   {
+    "invoice_number": "HX4504/26",
+    "invoice_date": "2026-07-28",
+    "supplier_name": "Karnaphuli Systems LLC",
+    "customer_name": "Bengal Foods Limited",
+    "subtotal": "126260.00",
+    "tax": "18939.00",
+    "total": "145199.00",
+    "currency": "BDT",
+    "line_items": []
+   }
+  ]
+ }
+]
