@@ -19,6 +19,8 @@ checks the arithmetic, duplicates and cross-document consistency; and makes ever
 ## Run with Docker
 
 ```bash
+free model visit https://openrouter.ai/ -> collect you api key. Put api key in to the env
+or you can use chatgpt or claude api key
 cp .env.example .env      # change every secret
 docker compose up --build
 ```
